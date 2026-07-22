@@ -1,0 +1,135 @@
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+  font-family: 'Segoe UI', system-ui, sans-serif;
+  background: linear-gradient(135deg,#f0f4ff,rgb(179, 22, 179));
+  min-height: 100vh;
+  color:#4f46e5;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 1rem;
+  font-style: italic;
+  font-weight: 500;
+}
+
+.container{
+    width:90%;
+    max-width:650px;
+    background:white;
+    padding:40px;
+    border-radius:15px;
+    text-align:center;
+    box-shadow:0 15px 35px rgba(0,0,0,.3);
+    transition:.4s;
+}
+body.dark .container{
+    background:#1f2937;
+    color:white;
+}
+
+.theme-btn{
+    float:right;
+    padding:8px 16px;
+    margin-bottom:20px;
+    background:#111827;
+    color:white;
+    border:none;
+    border-radius:8px;
+    cursor:pointer;
+}
+
+
+h1{
+    color:#1f2937;
+    margin-bottom:40px;
+}
+
+#quote{
+    width:80%;
+    margin:0 auto 25px;
+    font-size:24px;
+    line-height:1.7;
+    color:#374151;
+}
+.author {
+  margin-top: 0.9rem;
+  font-weight: 600;
+  color: rgb(90, 90, 255);
+  min-height: 24px;
+}
+.buttons{
+    display:flex;
+    justify-content:center;
+    gap:15px;
+    margin-top:30px;
+}
+
+.buttons button{
+    padding:14px 25px;
+    border:none;
+    border-radius:8px;
+    cursor:pointer;
+    font-size:16px;
+    transition:.3s;
+}
+
+#prevBtn{
+    background:#6b7280;
+    color:white;
+    border-radius:360px;
+padding: 11px 22px;
+  font-size: 14px;
+  border: none;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+#prevBtn:hover{
+    background:#4f46e5;
+}
+
+#prevBtn:disabled{
+    opacity:.5;
+    cursor:not-allowed;
+}
+
+#newBtn {
+padding: 11px 22px;
+  font-size: 14px;
+  border: none;
+  border-radius: 9px;
+  background: green;
+  color: #fff;
+  font-weight: 600;
+  cursor: pointer;
+    }
+
+#newBtn:hover { background: peru; }
+#newBtn:disabled { opacity: 0.5; cursor: default; }  
+
+
+body.dark{
+    background:linear-gradient(135deg,#111827,#000);
+}
+
+body.dark h1{
+    color:white;
+}
+
+body.dark #quote{
+    color:#f3f4f6;
+}
+
+body.dark #author{
+    color:#60a5fa;
+}
+
+body.dark .theme-btn{
+    background:#fbbf24;
+    color:rgb(255, 4, 4);
+}
+
+body.dark #newBtn{
+    background:#3b82f6;
+}
